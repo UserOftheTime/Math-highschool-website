@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    flex-wrap: wrap;
+}
+body{
+    background-color: rgb(191, 238, 191);
+}
+header{
+    width: 100%;
+    background-color: rgb(41, 160, 75);
+    display: flex;
+    position: fixed;
+}
+header h3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    padding-top: 20px;
+    cursor: pointer;
+    font-family: "Zain", sans-serif;
+    font-size: 25px;
+    color: white;
+}
+header a{
+    text-decoration: none;
+}
+header h3:hover{
+    color: greenyellow;
+}
+header h3:active{
+    color: green;
+}
+.logo {
+    width: 120px;
+    padding: 10px;
+    padding-left: 50px;
+}
+.flag{
+    position: absolute;
+    width: 70px;
+    right: 35px;
+    top: 5px;
+}
+h2{
+    padding-top: 60px;
+    float: right;
+    margin-right: 50px;
+    font-family: "Alexandria", sans-serif;
+}
+p{
+    padding-top: 20px;
+    float: right;
+    margin-left: 100px;
+    margin-right: 40px;
+    text-align: right;
+    font-size: 25px;
+    font-family: "Zain", sans-serif;
+    display: flex;
+}
+ul{
+    padding-top: 10px;
+    float: right;
+    margin-left: 100px;
+    margin-right: 60px;
+    text-align: right;
+    justify-content: right;
+    font-size: 25px;
+    font-family: "Zain", sans-serif;
+    direction: rtl;
+}
+.icon{
+    width: 50px;
+    padding-top: 100px;
+    padding-left: 30px;
+    cursor: pointer;
+}
+img{
+    cursor: pointer;
+}
+img:hover{
+    transform: scale(1.1);
+}
+.this{
+    color: rgb(8, 56, 8);
+}
